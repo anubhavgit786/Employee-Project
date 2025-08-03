@@ -1,0 +1,4 @@
+package com.anubhav.demo.repositories;
+
+public interface EmployeeRepository {
+}
